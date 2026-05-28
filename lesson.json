@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "title": "Day 2 - Functions and menu loop",
+        "completed": true
+    },
+    {
+        "id": 2,
+        "title": "Day 2 - Functions and menu loop",
+        "completed": true
+    },
+    {
+        "id": 3,
+        "title": "Next - Save progress to a file",
+        "completed": false
+    }
+]

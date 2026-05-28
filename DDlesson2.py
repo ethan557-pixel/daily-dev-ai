@@ -1,3 +1,11 @@
+from flask import sessions
+
+lessons = [
+    {"id": 1, "title": "Intro to Python", "completed": False},
+    {"id": 2, "title": "Flask Basics", "completed": False},
+    {"id": 3, "title": "APIs and Routes", "completed": False},
+]
+
 def display_lessons(lessons):
     print("\nDaily Dev\n")
 
