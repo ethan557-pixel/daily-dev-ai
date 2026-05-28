@@ -1,17 +1,18 @@
 [
     {
         "id": 1,
-        "title": "Day 2 - Functions and menu loop",
+        "title": "Day 1 - CLI Tracker",
         "completed": true
     },
     {
         "id": 2,
-        "title": "Day 2 - Functions and menu loop",
+        "title": "Day 2 - Functions & Loops",
         "completed": true
     },
     {
         "id": 3,
-        "title": "Next - Save progress to a file",
+        "title": "Next - JSON Persistence",
         "completed": false
     }
 ]
+
